@@ -1,9 +1,12 @@
+import Menu from "../Menu/menu";
+
 export default function Cabecalho(){
 
     return (
-        <header>
+        <header className="bg-amber-900 flex">
             <h1>Meu Componente</h1>
-            <button>Teste</button>
+            <Menu/>
         </header>
     );
 }
+
