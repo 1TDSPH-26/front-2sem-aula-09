@@ -1,1 +1,23 @@
 @import "tailwindcss";
+
+@layer base{
+
+
+    body{
+        /*@apply bg-[#000] text-[#fff];*/
+        @apply bg-blue-500 text-white;
+
+        .menu-1 l1{
+            @apply p-4;
+
+            &{
+                @apply m-0.5 rounded-2xl border-white border-2 ;
+            }
+
+            &:hover{
+                @apply bg-blue-700 rounded-2xl m-0.5 border-white border-2 ;
+            }
+    }
+    }
+
+}
