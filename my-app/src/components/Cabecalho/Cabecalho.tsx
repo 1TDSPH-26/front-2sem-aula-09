@@ -1,4 +1,4 @@
-import Menu from "../Menu/menu";
+import Menu from "../Menu/Menu";
 
 export default function Cabecalho(){
 
