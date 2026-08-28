@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 export default function Produtos(){
     return (
         <main>
@@ -5,3 +6,14 @@ export default function Produtos(){
         </main>
     );
 }
+=======
+
+export default function Produtos() {
+  return (
+    <main>
+        <h2>Produtos</h2>
+    </main>
+  )
+}
+
+>>>>>>> origin/feature/boiler-plate-pf0670
