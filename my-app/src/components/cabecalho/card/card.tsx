@@ -1,4 +1,5 @@
 
+import "./card.css"
 type TipoProps = {
     nomeProduto: string;
     preco: string;
