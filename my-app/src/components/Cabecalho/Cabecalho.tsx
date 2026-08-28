@@ -1,11 +1,11 @@
-import { Link } from "react-router"
 import Menu from "../Menu/Menu";
 
 export default function Cabecalho() {
+
     return (
-        <header>
-            <h1>Cabecalho</h1>
-            <Menu></Menu>
+        <header className="bg-amber-900 flex">
+            <h1>Meu Componente</h1>
+            <Menu />
         </header>
-    )
+    );
 }
