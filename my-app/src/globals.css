@@ -1,1 +1,16 @@
 @import "tailwindcss";
+
+@layer base{
+    body{
+        background-color: #000000;
+        color: #fff;
+    }
+
+    body{
+        @apply bg-blue-50 text-white
+
+        .menu-1 li{
+            @apply p-4;
+        }
+    }
+}
