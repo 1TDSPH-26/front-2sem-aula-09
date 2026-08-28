@@ -1,6 +1,7 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import App from './App.tsx'
+import './globals.css'
 
 //Importando os objetos do react rounter
 import {createBrowserRouter, RouterProvider } from 'react-router';
