@@ -3,7 +3,7 @@ import Menu from "../Menu/Menu";
 export default function Cabecalho(){
 
     return (
-        <header>
+        <header className="bg-amber-900 fle">
             <h1>Meu Componente</h1>
             <Menu/>
         </header>
